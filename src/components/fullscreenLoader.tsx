@@ -10,7 +10,7 @@ const FullscreenLoader: React.FC<FullscreenLoaderProps> = ({
   return (
     <div 
       className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-white/80 backdrop-blur-sm transition-opacity duration-300"
-      role="status"
+    
       aria-hidden="true"
       aria-live="polite"
       aria-busy="true"
